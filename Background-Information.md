@@ -1,4 +1,4 @@
-1. 1. Background
+Background
 
 
 1. A war breaks out in the realm of the divine, known as the Empyreal Realm. A certain group of figures known as the Dark Aspects revolt against the gods. These would-be-usurpers are subsequently cast down to the world of the mortals in the Material Realm as punishment.
